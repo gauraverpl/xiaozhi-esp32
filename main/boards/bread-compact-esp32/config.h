@@ -33,9 +33,6 @@
 #define ASR_BUTTON_GPIO         GPIO_NUM_19
 #define BUILTIN_LED_GPIO        GPIO_NUM_2
 
-#define ML307_RX_PIN            GPIO_NUM_16
-#define ML307_TX_PIN            GPIO_NUM_17
-
 #define DISPLAY_SDA_PIN GPIO_NUM_4
 #define DISPLAY_SCL_PIN GPIO_NUM_15
 #define DISPLAY_WIDTH   128
@@ -51,8 +48,19 @@
 #define DISPLAY_MIRROR_X true
 #define DISPLAY_MIRROR_Y true
 
-
 // A MCP Test: Control a lamp
 #define LAMP_GPIO GPIO_NUM_18
+
+// Servo (50 Hz PWM)
+#define SERVO_GPIO          GPIO_NUM_13
+#define SERVO_MIN_PULSE_US  500
+#define SERVO_MAX_PULSE_US  2400
+
+// L293D motor driver (GPIO 16 and GPIO 17 freed from ML307 UART)
+#define MOTOR_IN1_GPIO      GPIO_NUM_17
+#define MOTOR_IN2_GPIO      GPIO_NUM_21
+#define MOTOR_IN3_GPIO      GPIO_NUM_22
+#define MOTOR_IN4_GPIO      GPIO_NUM_23
+#define MOTOR_PWM_GPIO      GPIO_NUM_16
 
 #endif // _BOARD_CONFIG_H_
